@@ -11,12 +11,22 @@
 [![Symbol](https://img.shields.io/badge/Symbol-XAUUSD-F5B800?style=for-the-badge)](#-how-it-works)
 [![Strategy](https://img.shields.io/badge/Strategy-CPI%20News%20Straddle-14B8A6?style=for-the-badge)](#-the-rules)
 
-[![YouTube](https://img.shields.io/badge/YouTube-Watch%20the%20build-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@quantandcandles)
+[![YouTube](https://img.shields.io/badge/YouTube-Watch%20the%20video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/aVg5rTQp_pQ)
 [![Telegram](https://img.shields.io/badge/Telegram-Free%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/quantandcandles)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/quantandcandles)
 
 **Built in public by [Quant & Candles](https://www.youtube.com/@quantandcandles)** · trading strategies turned into running code
 
+</div>
+
+---
+
+## ▶️ Watch the full build
+
+<div align="center">
+<a href="https://youtu.be/aVg5rTQp_pQ"><img src="assets/video_thumbnail.jpg" alt="Gold CPI Trading Bot: 400 Pips in 90 Seconds, Both Directions (Python + MT5)" width="70%"></a>
+
+**[Gold CPI Trading Bot: 400 Pips in 90 Seconds, Both Directions (Python + MT5)](https://youtu.be/aVg5rTQp_pQ)**
 </div>
 
 ---
